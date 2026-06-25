@@ -1,0 +1,23 @@
+/* Custom styling overrides for the Swiper Slider controls */
+.menu-swiper .swiper-button-next,
+.menu-swiper .swiper-button-prev {
+  color: #b91c1c !important;
+  background: rgba(255, 255, 255, 0.95);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px border #f59e0b;
+}
+
+.menu-swiper .swiper-button-next:after,
+.menu-swiper .swiper-button-prev:after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.menu-swiper .swiper-pagination-bullet-active {
+  background: #b91c1c !important;
+  width: 20px !important;
+  border-radius: 4px !important;
+}
